@@ -28,7 +28,7 @@
 ### 🌱 Currently Expanding My Knowledge
 * 📡 **IoT (Internet of Things):** Exploring the connection between hardware and data.
 * 🔐 **Security:** Deepening my knowledge in secure process management.
-* 🌍 **Languages:** Improving my English (B1.1) for international environments.
+* 🌍 **Languages:** Improving my French (A1+) for international environments.
 
 ---
 
